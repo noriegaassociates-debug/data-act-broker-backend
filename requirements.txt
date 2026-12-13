@@ -42,7 +42,7 @@ SQLAlchemy==1.4.52
 SQLAlchemy-Utils==0.41.1
 suds-py3==1.4.5.0
 webargs==8.4.0
-Werkzeug==3.0.1
+Werkzeug==3.1.9
 xmltodict==0.13.0
 
 # implicit
