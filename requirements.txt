@@ -36,7 +36,7 @@ pytest-xdist==3.7.0
 python-dateutil==2.9.0
 PyYAML==6.0.1
 ratelimit==2.2.1
-requests==2.31.0
+requests==2.33.0
 # Keeping SQLAlchemy before 2.0.0 before major changes
 SQLAlchemy==1.4.52
 SQLAlchemy-Utils==0.41.1
