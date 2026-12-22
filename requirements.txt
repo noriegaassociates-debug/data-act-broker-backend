@@ -13,7 +13,7 @@ Flask-Cors==4.0.0
 Flask-Deprecate==0.1.3
 Flask-Login==0.6.3
 future==1.0.0
-marshmallow==3.21.1
+marshmallow==3.26.2
 numpy==1.26.4
 # Need to run 'opentelemetry-bootstrap -a install' after doing pip install for the first time and with any additional
 # opentelemetry imports. It is a CLI tool installed from the distro that reads through the list of packages installed in
